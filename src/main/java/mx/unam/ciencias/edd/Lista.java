@@ -1,4 +1,4 @@
-package mx.unam.ciencias.icc;
+package mx.unam.ciencias.edd;
 
 import java.util.Comparator;
 import java.util.Iterator;
@@ -302,20 +302,40 @@ public class Lista<T> implements Iterable<T> {
      * @return una nueva lista que es la reversa la que manda llamar el método.
      */
     public Lista<T> reversa() {
-        Nodo n = cabeza;
-	Lista<T> lista = new Lista<T>();
+	Lista<T> listaInvertida = new Lista<>();  // Nueva lista para los elementos en orden invertido
+	Nodo nodo = cabeza;  // Empezamos desde la cabeza de la lista original
+	
+    while (nodo != null) {
+        listaInvertida.agregaInicio(nodo.elemento);  // Agregamos cada elemento al inicio de la nueva lista
+        nodo = nodo.siguiente;  // Avanzamos al siguiente nodo en la lista original
+    }
+
+    return listaInvertida;  // Retornamos la lista invertida
+    }
+	/*        Nodo n = cabeza;
+		  Lista<T> lista = new Lista<T>();
 	while (n != null){
 	    lista.agregaInicio(n.elemento);
 	    n = n.siguiente;
 	}
 	return lista;
+	}*/
+    public T[] aArray(T[] array) {
+	 int n = getLongitud();
+	 Nodo nodo = cabeza;
+	 for (int i = 0; i < n; i++) {
+	     array[i] = nodo.elemento;
+	     nodo = nodo.siguiente;
+	 }
+	 return array;
     }
-
+    
     /**
      * Regresa una copia de la lista. La copia tiene los mismos elementos que la
      * lista que manda llamar el método, en el mismo orden.
      * @return una copiad de la lista.
      */
+    
     public Lista<T> copia() {
         Nodo n = cabeza;
 	Lista<T> lista = new Lista<T>();
@@ -530,15 +550,6 @@ public class Lista<T> implements Iterable<T> {
 	return ordenada;
     }
     
-
-    /**
-     * Regresa una copia de la lista recibida, pero ordenada. La lista recibida
-     * tiene que contener nada más elementos que implementan la interfaz {@link
-     * Comparable}.
-     * @param <T> tipo del que puede ser la lista.
-     * @param lista la lista que se ordenará.
-     * @return una copia de la lista recibida, pero ordenada.
-     */
     public static <T extends Comparable<T>>
     Lista<T> mergeSort(Lista<T> lista) {
         return lista.mergeSort((a, b) -> a.compareTo(b));

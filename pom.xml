@@ -4,16 +4,16 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
                              http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>mx.unam.ciencias.icc</groupId>
-  <artifactId>proyecto2</artifactId>
-  <version>ICC</version>
+  <groupId>mx.unam.ciencias.edd.proyecto1</groupId>
+  <artifactId>proyecto1</artifactId>
+  <version>EDD</version>
   <packaging>jar</packaging>
 
-  <name>proyecto2</name>
+  <name>proyecto1</name>
   <description>
-    proyecto 2
+    proyecto 1
   </description>
-  <url>https://aztlan.fciencias.unam.mx/gitlab/2025-1-icc/curso/-/wikis/Proyectos/Proyecto-2</url>
+  <url>https://aztlan.fciencias.unam.mx/gitlab/2025-2-edd/curso/-/wikis/Proyectos/Proyecto-1</url>
   <organization>
     <name>Miguel Ángel Jiménez Ramírez</name>
     <url>https://aztlan.fciencias.unam.mx/~canek/</url>
@@ -69,7 +69,7 @@
 	<configuration>
 	  <archive>
 	    <manifest>
-	      <mainClass>mx.unam.ciencias.icc.proyecto2</mainClass>
+	      <mainClass>mx.unam.ciencias.edd.proyecto1.Proyecto1</mainClass>
 	    </manifest>
 	  </archive>
 	</configuration>
@@ -89,7 +89,7 @@
 
     </plugins>
 
-    <finalName>proyecto2</finalName>
+    <finalName>proyecto1</finalName>
   </build>
 
   <reporting>
@@ -105,8 +105,8 @@
           <author>false</author>
           <version>false</version>
           <use>true</use>
-          <windowtitle>Introducción a Ciencias de la Computación</windowtitle>
-          <doctitle><![CDATA[<h1>Introducción a Ciencias de la Computación</h1>]]></doctitle>
+          <windowtitle>Estructuras de Datos</windowtitle>
+          <doctitle><![CDATA[<h1>Estructuras de Datos</h1>]]></doctitle>
         </configuration>
       </plugin>
 
