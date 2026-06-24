@@ -455,9 +455,6 @@ public class Lista<T> implements Iterable<T> {
         if (objeto == null || getClass() != objeto.getClass())
             return false;
         @SuppressWarnings("unchecked") Lista<T> lista = (Lista<T>)objeto;
-        if (lista == null){
-	    return false;
-	}
         if (lista.getLongitud() != longitud){
 	    return false;
 	}
